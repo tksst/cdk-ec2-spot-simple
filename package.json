@@ -64,7 +64,7 @@
     "npm-run-all2": "6.1.2",
     "prettier": "3.2.5",
     "publib": "0.2.799",
-    "secretlint": "8.1.2",
+    "secretlint": "15.1.0",
     "source-map-support": "0.5.21",
     "typescript": "5.3.3"
   },
